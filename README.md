@@ -4,6 +4,14 @@
 
 > English summary: **Saving Guard** is a local-first, privacy-minded personal finance PWA (React 19, TypeScript, Vite, Dexie/IndexedDB) built around one idea: *save first, spend what is left.* Before a big card purchase it shows how much it erodes this month's savings capacity and delays your goal. Data stays on the device; optional two-device sync goes through the user's own Google Drive `appDataFolder`, end-to-end encrypted (AES-GCM, PBKDF2 250k). It also ships as an Android app via Capacitor. See the sections below (Korean) for details.
 
+## 스크린샷
+
+샘플 데이터(가상 인물)로 찍은 화면입니다.
+
+| 홈 | 큰 지출 계산기 |
+|---|---|
+| ![홈](docs/screenshots/home.png) | ![큰 지출 계산기](docs/screenshots/calculator.png) |
+
 ## 왜 만들었나
 
 월급을 받고 고정비를 빼고 "남는 돈"을 저축하려는 구조에서는 목표 저축액이 거의 지켜지지 않습니다. 원인은 대개 신용카드입니다. 계획에 없던 큰 결제가 생기고, 무이자 할부는 앞으로 몇 달의 저축 여력을 조용히 미리 깎아 먹지만 눈에 보이지 않습니다.
